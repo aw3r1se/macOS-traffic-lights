@@ -6,10 +6,12 @@
  * React component), cast the imports accordingly.
  */
 declare const unfocused: string;
+declare const unfocusedBusy: string;
 
 declare const closeDefault: string;
 declare const closeHover: string;
 declare const closeActive: string;
+declare const closeBusy: string;
 
 declare const minimizeDefault: string;
 declare const minimizeHover: string;
@@ -21,9 +23,11 @@ declare const maximizeActive: string;
 
 export {
     unfocused,
+    unfocusedBusy,
     closeDefault,
     closeHover,
     closeActive,
+    closeBusy,
     minimizeDefault,
     minimizeHover,
     minimizeActive,
@@ -38,9 +42,16 @@ export interface ButtonStates {
     active: string;
 }
 
+export interface CloseButtonStates extends ButtonStates {
+    /** The window has a running process (a dot in the button) */
+    busy: string;
+}
+
 export interface TrafficLights {
     unfocused: string;
-    close: ButtonStates;
+    /** Close button of an unfocused window with a running process */
+    unfocusedBusy: string;
+    close: CloseButtonStates;
     minimize: ButtonStates;
     maximize: ButtonStates;
 }

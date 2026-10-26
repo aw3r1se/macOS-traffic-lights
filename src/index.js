@@ -1,8 +1,10 @@
 import unfocused from '../svg/unfocused.svg';
+import unfocusedBusy from '../svg/unfocused-busy.svg';
 
 import closeDefault from '../svg/close/default.svg';
 import closeHover from '../svg/close/hover.svg';
 import closeActive from '../svg/close/active.svg';
+import closeBusy from '../svg/close/busy.svg';
 
 import minimizeDefault from '../svg/minimize/default.svg';
 import minimizeHover from '../svg/minimize/hover.svg';
@@ -14,9 +16,11 @@ import maximizeActive from '../svg/maximize/active.svg';
 
 export {
     unfocused,
+    unfocusedBusy,
     closeDefault,
     closeHover,
     closeActive,
+    closeBusy,
     minimizeDefault,
     minimizeHover,
     minimizeActive,
@@ -31,10 +35,12 @@ export {
  */
 export const trafficLights = {
     unfocused,
+    unfocusedBusy,
     close: {
         default: closeDefault,
         hover: closeHover,
         active: closeActive,
+        busy: closeBusy,
     },
     minimize: {
         default: minimizeDefault,
